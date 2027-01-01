@@ -1,7 +1,7 @@
 # Personal OS: AI Assistant di Telegram
 Catat pengeluaran, jam kerja, dan atur jadwal lewat chat. (n8n + Gemini + Google Workspace)
 
-![workflow](screenshot.jpg)
+![workflow](screenshot.png)
 
 ## Cara pasang
 1. Buat Google Sheet, jalankan `setup-sheets.gs` di Apps Script.
